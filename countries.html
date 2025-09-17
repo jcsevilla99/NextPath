@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Countries - NextPath</title>
+<style>
+body {
+  margin:0;
+  font-family: Arial, sans-serif;
+  background: #f6f7eb;
+  color: #023020;
+  padding: 0;
+}
+
+/* Header */
+header {
+  background: #023020;
+  color: #f6f7eb;
+  text-align: center;
+  padding: 30px 20px;
+}
+header h1 {
+  margin: 0 0 10px 0;
+  font-size: 36px;
+}
+header p {
+  margin: 5px 0;
+  font-size: 16px;
+}
+header em {
+  color: #FFC917;
+  font-size: 18px;
+}
+
+/* Navigation Menu */
+nav {
+  background: #840032;
+  padding: 15px;
+  text-align: center;
+}
+nav a {
+  color: #f6f7eb;
+  margin: 0 15px;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 16px;
+}
+nav a:hover {
+  color: #FFC917;
+}
+
+/* Country Cards */
+h2 {
+  text-align: center;
+  color: #840032;
+  margin: 30px 0 20px 0;
+}
+.countries-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 25px;
+  padding-bottom: 30px;
+}
+.country-card {
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+  text-align: center;
+  width: 220px;
+  padding: 15px;
+  transition: transform 0.2s;
+}
+.country-card:hover {
+  transform: scale(1.05);
+}
+.country-card img {
+  width: 100px;
+  height: 70px;
+  object-fit: contain;
+  margin-bottom: 10px;
+}
+.country-card h3 {
+  margin: 10px 0 10px 0;
+  color: #840032;
+}
+.view-btn {
+  display: inline-block;
+  text-decoration: none;
+  background: #023020;
+  color: #f6f7eb;
+  padding: 8px 12px;
+  border-radius: 8px;
+  font-weight: bold;
+  transition: background 0.2s;
+}
+.view-btn:hover {
+  background: #840032;
+}
+
+/* Footer */
+footer {
+  background: #023020;
+  color: #f6f7eb;
+  text-align: center;
+  padding: 12px;
+  font-size: 14px;
+}
+</style>
+</head>
+<body>
+
+<!-- Header -->
+<header>
+  <h1>NextPath</h1>
+  <p><em>Your Journey Starts Here</em></p>
+</header>
+
+<!-- Navigation Menu -->
+<nav>
+  <a href="index.html">Home</a>
+  <a href="countries.html">Countries</a>
+  <a href="blog.html">Blog</a>
+  <a href="tips.html">Travel Tips</a>
+  <a href="about.html">About</a>
+  <a href="contact.html">Contact</a>
+</nav>
+
+<h2>Explore Countries</h2>
+
+<div class="countries-container">
+
+  <!-- Switzerland -->
+  <div class="country-card">
+    <img src="img/switzerland.png" alt="Switzerland Flag">
+    <h3>Switzerland</h3>
+    <a class="view-btn" href="switzerland.html">View Details</a>
+  </div>
+
+  <!-- Japan -->
+  <div class="country-card">
+    <img src="img/japann.png" alt="Japan Flag">
+    <h3>Japan</h3>
+    <a class="view-btn" href="japan.html">View Details</a>
+  </div>
+
+  <!-- France -->
+  <div class="country-card">
+    <img src="img/pfrance.png" alt="France Flag">
+    <h3>France</h3>
+    <a class="view-btn" href="france.html">View Details</a>
+  </div>
+
+  <!-- USA -->
+  <div class="country-card">
+    <img src="img/usaa.png" alt="USA Flag">
+    <h3>USA</h3>
+    <a class="view-btn" href="usa.html">View Details</a>
+  </div>
+
+  <!-- Turkiye -->
+  <div class="country-card">
+    <img src="img/turkiye.png" alt="Turkiye Flag">
+    <h3>Turkiye</h3>
+    <a class="view-btn" href="turkiye.html">View Details</a>
+  </div>
+
+</div>
+
+<footer>
+  John Christopher D. Sevilla | BSIT 3rd Year
+</footer>
+
+</body>
+</html>
